@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blox Market - متجر الروبكس والعملات الإلكترونية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .blox-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+        .card-hover:hover { transform: translateY(-8px); border-color: #3b82f6; }
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-900">
+
+    <!-- Header -->
+    <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl overflow-hidden shadow-lg border-2 border-blue-600">
+                    <!-- تأكد من وجود الصورة بنفس الاسم في المجلد -->
+                    <img src="1000189720.jpg" alt="Blox Market Logo" onerror="this.src='https://ui-avatars.com/api/?name=Blox+Market&background=2563eb&color=fff&bold=true'" class="w-full h-full object-cover">
+                </div>
+                <h1 class="text-2xl font-black text-slate-800 tracking-tight">BLOX <span class="text-blue-600">MARKET</span></h1>
+            </div>
+            <a href="https://wa.me/message/BGFJUUDW3THJA1" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-full font-bold transition-all shadow-md">
+                طلب شحن
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="blox-gradient py-20 px-4 text-white text-right relative">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-3/5 z-10">
+                <h2 class="text-4xl md:text-6xl font-black mb-6 leading-tight text-white">
+                    اشحن <span class="text-blue-500">روبكس</span> بأسعار <br>لا تقبل المنافسة!
+                </h2>
+                <p class="text-lg text-slate-300 mb-10 max-w-xl">
+                    متجر Blox Market الرسمي. شحن آمن 100% وتسليم فوري عبر فودافون كاش وإنستا باي.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#prices" class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-2xl font-bold text-lg transition shadow-xl shadow-blue-900/40">قائمة الأسعار</a>
+                </div>
+            </div>
+            <div class="md:w-2/5 flex justify-center animate-float">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Robux_2019_Logo_gold.svg" alt="Robux" class="w-48 h-48 md:w-64 md:h-64">
+            </div>
+        </div>
+    </section>
+
+    <!-- Prices Section -->
+    <section id="prices" class="py-20 px-4 max-w-7xl mx-auto">
+        <h3 class="text-3xl font-black text-center mb-12">أسعار الروبكس (Robux)</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Price Cards Generator -->
+            <script>
+                const packages = [
+                    { amount: 100, price: 40 },
+                    { amount: 200, price: 80 },
+                    { amount: 300, price: 120 },
+                    { amount: 400, price: 160 },
+                    { amount: 500, price: 200 },
+                    { amount: 1000, price: 400 }
+                ];
+                packages.forEach(pkg => {
+                    document.write(`
+                        <div class="bg-white p-8 rounded-[2rem] border border-gray-100 shadow-sm card-hover transition-all duration-300">
+                            <div class="flex justify-between items-center mb-6">
+                                <span class="text-3xl font-black text-blue-600">${pkg.amount}</span>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Robux_2019_Logo_gold.svg" class="w-8 h-8" alt="Robux">
+                            </div>
+                            <div class="text-4xl font-black mb-8">${pkg.price} <span class="text-lg text-slate-400">ج.م</span></div>
+                            <button onclick="order(${pkg.amount}, ${pkg.price})" class="w-full bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-blue-600 transition">اطلب الآن</button>
+                        </div>
+                    `);
+                });
+            </script>
+            <div class="bg-blue-600 p-8 rounded-[2rem] text-white text-center flex flex-col justify-center items-center shadow-lg">
+                <h4 class="text-2xl font-black mb-4 font-black">كميات أكثر؟</h4>
+                <p class="mb-6 opacity-90 text-sm">متوفر كميات أكبر بأسعار خاصة</p>
+                <a href="https://wa.me/201274975174" class="bg-white text-blue-600 px-8 py-3 rounded-xl font-bold hover:bg-slate-100 transition">استفسار واتساب</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Info -->
+    <section id="payment" class="py-20 bg-white border-y border-gray-100">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-black mb-8">وسائل الدفع المقبولة</h3>
+            <div class="grid md:grid-cols-2 gap-6 text-right">
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex items-center gap-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Vodafone_Logo.svg" class="w-10" alt="VF">
+                    <div>
+                        <p class="font-bold text-slate-500">فودافون كاش / انستا باي</p>
+                        <p class="text-2xl font-black text-blue-700 tracking-wider">01006388179</p>
+                    </div>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-2xl border border-blue-100 flex items-center gap-4">
+                    <span class="text-3xl">💬</span>
+                    <div>
+                        <p class="font-bold text-blue-700">للتأكيد والاستفسارات</p>
+                        <p class="text-xl font-black">01274975174</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12 text-center">
+        <p class="font-black text-xl mb-4 tracking-widest uppercase">Blox Market</p>
+        <p class="text-slate-500 text-sm">&copy; 2026 جميع الحقوق محفوظة لمتجر بلوكس ماركت</p>
+    </footer>
+
+    <script>
+        function order(amount, price) {
+            const msg = `السلام عليكم من متجر Blox Market، أرغب في باقة ${amount} روبكس بمبلغ ${price} جنيه.`;
+            window.open(`https://wa.me/message/BGFJUUDW3THJA1?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
+
